@@ -25,6 +25,12 @@ document.addEventListener('DOMContentLoaded', function () {
         card.appendChild(name);
         card.appendChild(image);
         container.appendChild(card);
+
+        // Tipos
+        const types = document.createElement('p');
+        types.textContent = 'Tipos: ' + pokemon.types.map(t => t.type.name).join(', ');
+        card.appendChild(types);
+        
     }
 
     // Funció per cargar i mostrar el Pokémon segons la cerca
