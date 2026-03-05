@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', function () {
         card.appendChild(image);
         container.appendChild(card);
 
-        // Tipus de Pokemons
+        // Tipus de Pokemons --> @Jowi
         const types = document.createElement('p');
         types.textContent = 'Tipos: ' + pokemon.types.map(t => t.type.name).join(', ');
         card.appendChild(types);
